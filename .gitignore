@@ -1,0 +1,10 @@
+# 小说数据文件（用户创作内容，不纳入版本控制）
+/outline.md
+/style.md
+/timeline.md
+/characters/
+/events/
+/chapters/
+
+# Claude Code 本地配置
+.claude/
