@@ -1,6 +1,6 @@
 {
   "name": "novel",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "小说写作辅助插件：大纲编写、人物设定、事件设定、时间线管理、风格系统、原文导入、智能续写，支持伏笔追踪和动态上下文加载",
   "author": {
     "name": "cabinary"
